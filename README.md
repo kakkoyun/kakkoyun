@@ -85,6 +85,10 @@ Further details [wakatime.com/@kemal](https://wakatime.com/@kemal)
 
 ### ✍️ Blog posts
 <!-- BLOG-POST-LIST:START -->
+ - [Parkinson&#39;s Law in Reverse: Garbage Collecting My Work Before a Team Change](https://kakkoyun.me/posts/parkinsons-law-in-reverse/) `October 23, 2026` 
+
+ - [Hooking into the Go Toolchain](https://kakkoyun.me/posts/hooking-into-the-go-toolchain/) `October 5, 2026` 
+
  - [New world as an ADHD person](https://kakkoyun.me/posts/adhd-new-world/) `August 28, 2026` 
 
  - [My Second Brain System: PARA, Readwise, and an LLM captures my thoughts](https://kakkoyun.me/posts/second-brain-system/) `August 21, 2026` 
@@ -100,10 +104,6 @@ Further details [wakatime.com/@kemal](https://wakatime.com/@kemal)
  - [Why I Keep Mentoring in Open Source](https://kakkoyun.me/posts/mentorship-in-open-source/) `May 22, 2026` 
 
  - [From talk to docs: The Zen of Prometheus](https://kakkoyun.me/posts/from-talk-to-docs-the-zen-of-prometheus/) `May 15, 2026` 
-
- - [Measuring Software Performance: Why Your Benchmarks Are Probably Lying](https://kakkoyun.me/posts/fosdem-2026-measuring-software-performance/) `March 6, 2026` 
-
- - [Auto-Instrumenting Go: From eBPF to USDT Probes](https://kakkoyun.me/posts/fosdem-2026-auto-instrumenting-go/) `February 27, 2026` 
 <!-- BLOG-POST-LIST:END -->
 
 For more visit [kakkoyun.me/posts](https://kakkoyun.me/posts)
