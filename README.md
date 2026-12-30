@@ -68,13 +68,13 @@ Learn more at [kakkoyun.me/about](https://kakkoyun.me/about)
 <!--START_SECTION:waka-->
 
 ```txt
-From: 20 December 2026 - To: 27 December 2026
+From: 21 December 2026 - To: 28 December 2026
 
-Other         24 hrs 30 mins        ████████████████▓░░░░░░░░   66.44 %
-Go            4 hrs 31 mins         ███░░░░░░░░░░░░░░░░░░░░░░   12.27 %
-Markdown      3 hrs 22 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.14 %
-TypeScript    46 mins               ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.10 %
-JavaScript    41 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.86 %
+Other         24 hrs 59 mins        ████████████████▓░░░░░░░░   66.78 %
+Go            5 hrs 49 mins         ████░░░░░░░░░░░░░░░░░░░░░   15.55 %
+Markdown      3 hrs 9 mins          ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 %
+JavaScript    39 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.78 %
+TypeScript    24 mins               ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.10 %
 ```
 
 <!--END_SECTION:waka-->
